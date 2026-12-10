@@ -1,0 +1,121 @@
+/* Faixa de aviso */
+.faixa-aviso {
+    background: linear-gradient(90deg, #d6336c, #f06595, #d6336c);
+    color: #fff;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* Cabeçalho com Glassmorphism */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0.9rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.55);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    backdrop-filter: blur(14px) saturate(160%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 6px 24px rgba(214, 51, 108, 0.12);
+}
+
+.cabecalho .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--framboesa, #d6336c);
+}
+
+.logo-img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 2px 10px rgba(214, 51, 108, 0.3);
+}
+
+.menu { display: flex; gap: 1.5rem; }
+
+.menu a {
+    color: var(--vinho, #5a1e36);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 0; height: 2px;
+    background: var(--framboesa, #d6336c);
+    transition: width 0.3s;
+}
+
+.menu a:hover { color: var(--framboesa, #d6336c); }
+.menu a:hover::after { width: 100%; }
+
+.check-menu, .icone-menu, .overlay-menu { display: none; }
+
+@media (max-width: 768px) {
+    .cabecalho { padding: 0.8rem 1.2rem; }
+
+    .icone-menu {
+        display: block;
+        font-size: 1.6rem;
+        color: var(--framboesa, #d6336c);
+        cursor: pointer;
+        user-select: none;
+        z-index: 102;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.7);
+        -webkit-backdrop-filter: blur(14px);
+        backdrop-filter: blur(14px);
+        border-radius: 14px;
+        padding: 0.6rem 0 1rem;
+        margin-top: 0.8rem;
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        gap: 0.4rem;
+        position: relative;
+        z-index: 101;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+        padding: 0.5rem 0;
+        width: 100%;
+        text-align: center;
+        white-space: nowrap;
+        position: relative;
+        z-index: 102;
+    }
+
+    .check-menu:checked ~ .overlay-menu {
+        display: block;
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        background: transparent;
+        z-index: 99;
+    }
+
+    .check-menu:checked ~ .menu { display: flex; }
+}

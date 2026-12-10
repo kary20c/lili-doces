@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monte seu Pedido | Lili Doces</title>
+<link rel="icon" href="imagens/logo_lilidoces.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="faixa-aviso">Encomendas abertas para Rio Branco - AC | Peça também pelo nosso WhatsApp!</div>
+<header class="cabecalho"><div class="wrap nav-in">
+  <a class="logo" href="index.html"><img src="imagens/logo_lilidoces.png" alt="Lili Doces Logo" class="logo-img"><span>Lili Doces</span></a>
+  <input type="checkbox" id="check" class="check-menu"><label for="check" class="icone-menu">&#9776;</label><label for="check" class="overlay-menu"></label>
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <div class="sub"><a href="cardapio.html">Cardápio <small>▾</small></a><div class="sub-menu"><a href="cardapio.html">Cardápio e preços</a><a href="ocasioes.html">Bolos por ocasião</a><a href="tamanhos.html">Tamanhos e fatias</a></div></div>
+    <a href="galeria.html">Galeria</a>
+    <div class="sub"><a href="sobre.html">Sobre nós <small>▾</small></a><div class="sub-menu"><a href="sobre.html">Sobre nós</a><a href="contato.html">Contato</a></div></div>
+    <a href="pedido.html" class="menu-cta">Fazer pedido</a>
+  </nav>
+</div></header>
+
+<section class="wrap bloco">
+  <h1 class="titulo">Monte seu Pedido</h1>
+  <div class="pedido-grid">
+    <form id="formPedido" class="vidro form">
+      <label>Tipo de bolo<select id="pTipo"></select></label>
+      <label>Tamanho<select id="pTamanho"></select></label>
+      <label>Recheio / sabor<input id="pRecheio" type="text" placeholder="Ex.: brigadeiro, ninho, chocolate..." maxlength="60"></label>
+      <label>Data do evento<input id="pData" type="date"></label>
+      <label>Seu nome<input id="pNome" type="text" placeholder="Como podemos te chamar?" required maxlength="50"></label>
+      <label>Observações<textarea id="pObs" rows="3" placeholder="Tema, nome no topo, cores..." maxlength="200"></textarea></label>
+      <button type="submit" class="btn-verde">Enviar pedido no WhatsApp</button>
+    </form>
+    <aside class="vidro resumo">
+      <div class="resumo-foto"><img id="pFoto" src="imagens/bolo_laco_azul_fundo_rosa.jpg" alt="Prévia do bolo escolhido"></div>
+      <h3 id="rTipo">Bolo Confeitado</h3>
+      <span id="rPreco" class="preco">A partir de R$ 90,00</span>
+      <p class="rotulo">Mensagem que será enviada:</p>
+      <pre id="rMsg" class="msg"></pre>
+      <small>Valor final combinado pelo WhatsApp conforme tamanho e decoração.</small>
+    </aside>
+  </div>
+</section>
+
+<section class="wrap bloco faq">
+  <h2 class="titulo" data-reveal>Perguntas frequentes</h2>
+  <div class="faq-lista" data-reveal>
+    <details><summary>Com quanto tempo de antecedência devo encomendar?</summary><p>Quanto antes, melhor. Chame no WhatsApp com a data do evento e confirmamos a disponibilidade.</p></details>
+    <details><summary>Vocês entregam?</summary><p>Atendemos em Rio Branco - AC. Combinamos retirada ou entrega pelo WhatsApp.</p></details>
+    <details><summary>Posso personalizar o bolo?</summary><p>Sim. Os bolos confeitados são personalizados para festas, com tema, cores e topo à sua escolha.</p></details>
+    <details><summary>Como é feito o pagamento?</summary><p>Combinamos a forma de pagamento junto com o pedido, pelo WhatsApp.</p></details>
+  </div>
+</section>
+
+<footer class="rodape"><div class="wrap rodape-grid">
+  <div><strong>Lili Doces</strong><p>Confeitaria artesanal em Rio Branco - AC.</p></div>
+  <div><a href="cardapio.html">Cardápio</a><a href="galeria.html">Galeria</a><a href="pedido.html">Fazer pedido</a></div>
+  <div><p>Encomendas via WhatsApp:</p><a href="https://wa.me/556899963545" target="_blank">(68) 9996-3545</a></div>
+</div><p class="copy">&copy; 2026 Bolos da lilidoces. Todos os direitos reservados.</p></footer>
+<script src="js/extras.js"></script>
+</body>
+</html>
