@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato | Lili Doces</title>
+<link rel="icon" href="imagens/logo_lilidoces.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="faixa-aviso">Encomendas abertas para Rio Branco - AC | Peça também pelo nosso WhatsApp!</div>
+<header class="cabecalho"><div class="wrap nav-in">
+  <a class="logo" href="index.html"><img src="imagens/logo_lilidoces.png" alt="Lili Doces Logo" class="logo-img"><span>Lili Doces</span></a>
+  <input type="checkbox" id="check" class="check-menu"><label for="check" class="icone-menu">&#9776;</label><label for="check" class="overlay-menu"></label>
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <div class="sub"><a href="cardapio.html">Cardápio <small>▾</small></a><div class="sub-menu"><a href="cardapio.html">Cardápio e preços</a><a href="ocasioes.html">Bolos por ocasião</a><a href="tamanhos.html">Tamanhos e fatias</a></div></div>
+    <a href="galeria.html">Galeria</a>
+    <div class="sub"><a href="sobre.html">Sobre nós <small>▾</small></a><div class="sub-menu"><a href="sobre.html">Sobre nós</a><a href="contato.html">Contato</a></div></div>
+    <a href="pedido.html" class="menu-cta">Fazer pedido</a>
+  </nav>
+</div></header>
+
+<section id="contato" class="wrap bloco">
+  <h1 class="titulo">Fale Conosco</h1>
+  <p class="centro suave">Tem alguma dúvida, elogio ou sugestão? Envie sua mensagem para nós!</p>
+  <div class="contato-grid">
+    <form id="formContato" class="vidro form" novalidate>
+      <label>Nome Completo<input type="text" id="nome" required></label>
+      <label>Telefone (ex: 68999999999)<input type="text" id="telefone" placeholder="68999999999" required></label>
+      <label>CPF (apenas números ou com pontos)<input type="text" id="cpf" placeholder="000.000.000-00" required></label>
+      <label>Sua Mensagem ou Dúvida<textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea></label>
+      <button type="submit" class="btn-verde">Enviar Mensagem</button>
+      <p id="mensagemFeedback" class="feedback"></p>
+    </form>
+    <div class="vidro mapa">
+      <h2>Onde Estamos</h2>
+      <p>Atendemos com muito carinho em Rio Branco - AC</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31822.427845187146!2d-67.824965!3d-9.97499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91fedf31d0445f1b%3A0x63346ff175cb75d5!2sRio%20Branco%2C%20AC!5e0!3m2!1spt-BR!2sbr!4v1650000000000" loading="lazy" allowfullscreen title="Mapa de Rio Branco - AC"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="rodape"><div class="wrap rodape-grid">
+  <div><strong>Lili Doces</strong><p>Confeitaria artesanal em Rio Branco - AC.</p></div>
+  <div><a href="cardapio.html">Cardápio</a><a href="galeria.html">Galeria</a><a href="pedido.html">Fazer pedido</a></div>
+  <div><p>Encomendas via WhatsApp:</p><a href="https://wa.me/556899963545" target="_blank">(68) 9996-3545</a></div>
+</div><p class="copy">&copy; 2026 Bolos da lilidoces. Todos os direitos reservados.</p></footer>
+<script src="js/extras.js"></script>
+</body>
+</html>
